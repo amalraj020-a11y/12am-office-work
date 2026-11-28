@@ -16,7 +16,7 @@ import time
 import urllib.error
 import urllib.request
 import zipfile
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -186,10 +186,22 @@ def whatsapp_notify(today: str, session: str, results: list[dict], model: str, p
         return f"Failed: {type(exc).__name__}: {exc}"[:300]
 
 
+def scheduled_session(start: datetime) -> tuple[str, str]:
+    schedule = os.environ.get("AMALA_SCHEDULE", "").strip()
+    slots = {"30 18 * * *": (18, 30, "12AM"), "30 6 * * *": (6, 30, "12PM")}
+    if schedule not in slots:
+        return start.date().isoformat(), "12AM" if start.hour < 6 else "12PM"
+    hour, minute, session = slots[schedule]
+    current_utc = datetime.now(timezone.utc)
+    scheduled_utc = current_utc.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    if scheduled_utc > current_utc:
+        scheduled_utc -= timedelta(days=1)
+    scheduled_ist = scheduled_utc.astimezone(IST)
+    return scheduled_ist.date().isoformat(), session
+
 def main() -> int:
     start = datetime.now(IST)
-    today = start.date().isoformat()
-    session = "12AM" if start.hour < 6 else "12PM"
+    today, session = scheduled_session(start)
     REPORTS.mkdir(parents=True, exist_ok=True)
     day_dir = next_day(today)
     offset = start.toordinal() % len(PROGRAMS)
