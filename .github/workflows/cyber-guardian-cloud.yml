@@ -35,6 +35,8 @@ jobs:
           git config user.email "amalaraj020@gmail.com"
 
       - name: Run passive Cyber Guardian session
+        env:
+          AMALA_SCHEDULE: ${{ github.event.schedule }}
         run: python automation/amala_cyber_guardian.py
 
       - name: Upload evidence if publication fails
