@@ -203,6 +203,10 @@ def main() -> int:
     start = datetime.now(IST)
     today, session = scheduled_session(start)
     REPORTS.mkdir(parents=True, exist_ok=True)
+    report_path = REPORTS / f"{today}-{session}.md"
+    if report_path.exists():
+        print(json.dumps({"status": "already_complete", "report": str(report_path), "session": session}))
+        return 0
     day_dir = next_day(today)
     offset = start.toordinal() % len(PROGRAMS)
     selected = [PROGRAMS[(offset + i) % len(PROGRAMS)] for i in range(3)]
