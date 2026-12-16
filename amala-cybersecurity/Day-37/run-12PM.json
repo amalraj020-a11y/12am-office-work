@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-16",
+  "session": "12PM",
+  "started": "2026-12-16T22:59:41.790084+05:30",
+  "finished": "2026-12-16T22:59:42.452805+05:30",
+  "model": "none",
+  "programs": [
+    {
+      "organization": "Shopify",
+      "sector": "E-commerce",
+      "region": "Global",
+      "url": "https://hackerone.com/shopify",
+      "status": 200,
+      "final_url": "https://hackerone.com/shopify",
+      "hash": "e51808a322c48c73",
+      "authorization_signals": [],
+      "prohibited_signals": [],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    },
+    {
+      "organization": "Automattic",
+      "sector": "Publishing",
+      "region": "Global",
+      "url": "https://hackerone.com/automattic",
+      "status": 200,
+      "final_url": "https://hackerone.com/automattic",
+      "hash": "b85c2e4871311805",
+      "authorization_signals": [],
+      "prohibited_signals": [],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    },
+    {
+      "organization": "curl",
+      "sector": "Open source",
+      "region": "Global",
+      "url": "https://curl.se/docs/bugbounty.html",
+      "status": 200,
+      "final_url": "https://curl.se/dev/vuln-disclosure.html",
+      "hash": "c115f77fe8167672",
+      "authorization_signals": [
+        "scope",
+        "bounty"
+      ],
+      "prohibited_signals": [
+        "denial of service",
+        "out of scope"
+      ],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    }
+  ]
+}
