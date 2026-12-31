@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-01",
+  "session": "12AM",
+  "started": "2027-01-01T05:19:57.267751+05:30",
+  "finished": "2027-01-01T05:19:57.807141+05:30",
+  "model": "none",
+  "programs": [
+    {
+      "organization": "Mozilla",
+      "sector": "Open source",
+      "region": "Global",
+      "url": "https://www.mozilla.org/en-US/security/bug-bounty/",
+      "status": 200,
+      "final_url": "https://www.mozilla.org/en-US/security/bug-bounty/",
+      "hash": "79bfa181b24256cd",
+      "authorization_signals": [
+        "safe harbor",
+        "scope",
+        "authorized",
+        "bounty",
+        "eligible"
+      ],
+      "prohibited_signals": [],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    },
+    {
+      "organization": "GitLab",
+      "sector": "Open source",
+      "region": "Global",
+      "url": "https://hackerone.com/gitlab",
+      "status": 200,
+      "final_url": "https://hackerone.com/gitlab",
+      "hash": "2dfeb0ba0e18d33d",
+      "authorization_signals": [],
+      "prohibited_signals": [],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    },
+    {
+      "organization": "Shopify",
+      "sector": "E-commerce",
+      "region": "Global",
+      "url": "https://hackerone.com/shopify",
+      "status": 200,
+      "final_url": "https://hackerone.com/shopify",
+      "hash": "4d4276ea2bfb31e5",
+      "authorization_signals": [],
+      "prohibited_signals": [],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    }
+  ]
+}
