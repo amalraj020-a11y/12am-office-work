@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "session": "12PM",
+  "started": "2027-01-02T19:28:45.470409+05:30",
+  "finished": "2027-01-02T19:28:46.386447+05:30",
+  "model": "none",
+  "programs": [
+    {
+      "organization": "GitLab",
+      "sector": "Open source",
+      "region": "Global",
+      "url": "https://hackerone.com/gitlab",
+      "status": 200,
+      "final_url": "https://hackerone.com/gitlab",
+      "hash": "4c3193d0a2e7928d",
+      "authorization_signals": [],
+      "prohibited_signals": [],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    },
+    {
+      "organization": "Shopify",
+      "sector": "E-commerce",
+      "region": "Global",
+      "url": "https://hackerone.com/shopify",
+      "status": 200,
+      "final_url": "https://hackerone.com/shopify",
+      "hash": "cad11063c452ff5f",
+      "authorization_signals": [],
+      "prohibited_signals": [],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    },
+    {
+      "organization": "Automattic",
+      "sector": "Publishing",
+      "region": "Global",
+      "url": "https://hackerone.com/automattic",
+      "status": 200,
+      "final_url": "https://hackerone.com/automattic",
+      "hash": "b4d5e8c2870c18e4",
+      "authorization_signals": [],
+      "prohibited_signals": [],
+      "reward_evidence": [],
+      "error": "",
+      "decision": "Policy page observed; scope must be read and verified before any testing"
+    }
+  ]
+}
